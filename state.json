@@ -512,7 +512,5 @@
       "live_notified": [],
       "upcoming_notified": []
     }
-  },
-  "last_error": "YouTube API Quota/Permission Error (403): The request cannot access user rating information. This error may occur because the request is not properly authorized to use the <code>myRating</code> parameter.",
-  "last_error_time": "2026-12-28T16:55:22.781768+00:00"
+  }
 }
